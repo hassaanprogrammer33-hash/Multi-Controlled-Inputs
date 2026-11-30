@@ -30,12 +30,12 @@ const Singleitem = ({ rgb, hex, type }) => {
           <IoCheckmarkDoneCircle
             IoCopyOutline
             onClick={handleClick}
-            className="text-2xl text-green-500  group-hover:translate-y-0 transition-all 0.6 absolute top-3 right-3 -translate-y-10"
+            className="text-2xl text-green-500  group-hover:translate-y-0 group-active:translate-y-0 transition-all 0.6 absolute top-3 right-3 -translate-y-10"
           />
         ) : (
           <IoCopyOutline
             onClick={handleClick}
-            className="text-2xl group-hover:translate-y-0 transition-all 0.6 absolute top-3 right-3 -translate-y-10"
+            className="text-2xl group-hover:translate-y-0 transition-all 0.6 absolute group-active:translate-y-0 top-3 right-3 -translate-y-10"
           />
         )}
       </div>
