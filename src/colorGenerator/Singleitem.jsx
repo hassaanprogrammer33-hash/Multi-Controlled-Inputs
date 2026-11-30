@@ -22,7 +22,7 @@ const Singleitem = ({ rgb, hex, type }) => {
         }}
         className={`${
           type == "shade" ? "text-white!" : "text-black"
-        } py-20 rounded-md text-center relative group overflow-hidden cursor-pointer`}
+        } py-20 rounded-md text-center relative  overflow-hidden cursor-pointer`}
       >
         <h2 className="text-center text-xl">#{hex}</h2>
 
@@ -30,12 +30,12 @@ const Singleitem = ({ rgb, hex, type }) => {
           <IoCheckmarkDoneCircle
             IoCopyOutline
             onClick={handleClick}
-            className="text-2xl text-green-500  group-hover:translate-y-0 group-active:translate-y-0 transition-all 0.6 absolute top-3 right-3 -translate-y-10"
+            className="text-2xl text-green-500   absolute top-3 right-3 "
           />
         ) : (
           <IoCopyOutline
             onClick={handleClick}
-            className="text-2xl group-hover:translate-y-0 transition-all 0.6 absolute group-active:translate-y-0 top-3 right-3 -translate-y-10"
+            className="text-2xl  absolute top-3 right-3 "
           />
         )}
       </div>
