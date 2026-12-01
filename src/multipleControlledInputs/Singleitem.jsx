@@ -1,55 +1,28 @@
-
-import React from 'react';
+import React from "react";
 
 const Singleitem = ({name,email,classi,age,DOB}) => {
+  const imageId = Math.floor(Math.random() * 1000);
+
   return (
-    <div className="w-[90%] max-w-sm overflow-hidden rounded-2xl bg-white shadow-lg border border-gray-200">
+    <div className="w-72 bg-white shadow-lg rounded-xl overflow-hidden p-4">
+      {/* Profile Image */}
+      <img
+         src={`https://picsum.photos/id/${Math.floor(Math.random()*100)}/300/300`}
+        alt="Profile"
+        className="w-28 h-28 rounded-full object-cover mx-auto"
+      />
 
-      {/* Student Image */}
-      <div className="h-52 w-full overflow-hidden">
-        <img
-           src={`https://picsum.photos/id/${Math.floor(Math.random()*100)}/510/300`}
-          alt="Student"
-          className="h-full w-full object-cover"
-        />
-      </div>
+      {/* User Details */}
+      <div className="text-center mt-4 space-y-3">
+        <h2 className="text-xl font-bold">{name}</h2>
 
-      {/* Student Information */}
-      <div className="p-6">
+        <p className="text-gray-600">{email}</p>
 
-        <h2 className="mb-5 text-xl font-bold text-gray-800">
-          Student Information
-        </h2>
+        <p className="text-gray-600">{age}</p>
 
-        <div className="space-y-4">
+        <p className="text-gray-600">{DOB}</p>
 
-          <div className="flex justify-between">
-            <span className="text-gray-500">Name</span>
-            <span className="font-semibold text-gray-800">{name}</span>
-          </div>
-
-          <div className="flex justify-between">
-            <span className="text-gray-500">Email</span>
-            <span className="font-semibold text-gray-800">{email}</span>
-          </div>
-
-          <div className="flex justify-between">
-            <span className="text-gray-500">Class</span>
-            <span className="font-semibold text-gray-800">{classi}</span>
-          </div>
-
-          <div className="flex justify-between">
-            <span className="text-gray-500">Date of Birth</span>
-            <span className="font-semibold text-gray-800">{DOB}</span>
-          </div>
-
-          <div className="flex justify-between">
-            <span className="text-gray-500">Age</span>
-            <span className="font-semibold text-gray-800">{age}</span>
-          </div>
-
-        </div>
-
+        <p className="text-gray-600">{classi}</p>
       </div>
     </div>
   );

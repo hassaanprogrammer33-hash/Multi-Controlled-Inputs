@@ -13,6 +13,8 @@ import LoremGenerator from "./controlledInputs/LoremGenerator";
 import Generator from "./colorGenerator/Generator";
 import MultipleControlled from "./multipleControlledInputs/MultipleControlled";
 import RefBasic from "./Useref/RefBasic";
+import CustomInput from "./controlledInputs/CustomInput";
+import Secommerence from "./sanoEcommerence/Secommerence";
 
 const App = () => {
   return (
@@ -25,12 +27,14 @@ const App = () => {
       {/* <CleanUp/> */}
       {/* <Apis/> */}
       {/* <Instagram/> */}
-      {/* <Inputs/> */}
+      <Inputs/>
       {/* <LoremGenerator/> */}
     
-      <Generator />
+      {/* <Generator /> */}
       {/* <MultipleControlled/> */}
       {/* <RefBasic/> */}
+      {/* <CustomInput/> */}
+      {/* <Secommerence/> */}
       <Toaster position="top-left" reverseOrder={false} />
     </div>
   );

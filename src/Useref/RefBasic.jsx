@@ -1,50 +1,33 @@
 import React, { useRef } from "react";
 
 const RefBasic = () => {
-  const change = useRef();
+  const heading = useRef();
+  let colors = ["a", "b", "c", "d", "e", "f", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 
-  let colors = [
-    "A",
-    "B",
-    "C",
-    "D",
-    "E",
-    "F",
-    "0",
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8",
-    "9",
-  ];
+  const generateColor = ()=>{
+    let random = Math.random() * colors.length;
+    let floor = Math.floor(random);
+    return floor;
 
-  let generateColor =()=>{
-      let random = Math.random() * colors.length;
-      let floor = Math.floor(random);
-      return floor;
   }
 
-  const handleclick = () => {
-      let hex = "#";
-      for (let i = 0; i < 6; i++) {
+  const handleClick = () => {
+    let hex = "#";
+    for (let i = 0; i < 6; i++) {
       hex += colors[generateColor()];
-
     }
-    change.current.style.backgroundColor = hex
+    heading.current.style.backgroundColor = hex;
   };
+
   return (
     <>
-      <div className="flex my-10 flex-col gap-3 items-center justify-center text-center">
-        <div ref={change} className="text-3xl p-20 rounded-xl text-center  my-5 font-semibold">
+      <div className="flex flex-col gap-3 items-center my-5">
+        <h2 ref={heading} className="p-10 rounded-md text-3xl text-medium tex-gray-100">
           Salam
-        </div>
+        </h2>
         <button
-          onClick={handleclick}
-          className="rounded-lg px-7 py-2 bg-gray-700 text-white cursor-pointer hover:scale-95 text-lg"
+          onClick={handleClick}
+          className="px-5 py-2 hover:scale-95 cursor-pointer bg-gray-800 text-white text-center rounded-md"
         >
           Change
         </button>
