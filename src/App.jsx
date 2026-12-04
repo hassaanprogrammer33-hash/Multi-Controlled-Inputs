@@ -27,14 +27,14 @@ const App = () => {
       {/* <CleanUp/> */}
       {/* <Apis/> */}
       {/* <Instagram/> */}
-      <Inputs/>
+      {/* <Inputs/> */}
       {/* <LoremGenerator/> */}
     
       {/* <Generator /> */}
       {/* <MultipleControlled/> */}
       {/* <RefBasic/> */}
       {/* <CustomInput/> */}
-      {/* <Secommerence/> */}
+      <Secommerence/>
       <Toaster position="top-left" reverseOrder={false} />
     </div>
   );
