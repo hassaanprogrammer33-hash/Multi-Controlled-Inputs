@@ -27,11 +27,11 @@ const App = () => {
       {/* <CleanUp/> */}
       {/* <Apis/> */}
       {/* <Instagram/> */}
-      <Inputs/>
+      {/* <Inputs/> */}
       {/* <LoremGenerator/> */}
     
       {/* <Generator /> */}
-      {/* <MultipleControlled/> */}
+      <MultipleControlled/>
       {/* <RefBasic/> */}
       {/* <CustomInput/> */}
       {/* <Secommerence/> */}
